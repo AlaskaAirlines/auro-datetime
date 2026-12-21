@@ -40,6 +40,8 @@ Shows a date or time as text, formatted for a language and region you choose and
 | post      | ui       | Content shown after the date or time, such as "local time". The element doesn't currently let content sit right against the date or time: this content, or text right after the element, always shows with a space between them, so a period or comma can't follow the date or time directly. |
 | pre       | ui       | Content shown before the date or time, such as "Departs". The element doesn't currently let content sit right against the date or time: this content, or text right before the element, always shows with a space between it and the date or time.                                            |
 <!-- AURO-GENERATED-CONTENT:END -->
+<!-- AURO-GENERATED-CONTENT:START (FILE:src=./../docs/pages/examples.md) -->
+<!-- The below content is automatically added from ./../docs/pages/examples.md -->
 
 ## Basic
 
@@ -55,7 +57,6 @@ Without `value`, the element shows today's date.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/basic.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/basic.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-datetime type="date"&gt;&lt;/auro-datetime&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
@@ -80,7 +81,6 @@ Use `type` to choose what to show: `date` for the full date, `numeric` for a sho
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=./../apiExamples/basic-time.html) -->
 <!-- The below code snippet is automatically added from ./../apiExamples/basic-time.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-datetime type="time"&gt;&lt;/auro-datetime&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
@@ -99,7 +99,6 @@ Use `type` to choose what to show: `date` for the full date, `numeric` for a sho
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/numeric-date.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/numeric-date.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-datetime type="numeric"&gt;&lt;/auro-datetime&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
@@ -127,7 +126,6 @@ Without `timezone`, the element shows the date and time as written in `value`, i
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/set-date.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/set-date.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-datetime value="1975-08-19T23:15:30"&gt;&lt;/auro-datetime&gt;&lt;br&gt;
 &lt;auro-datetime weekday="long" month="long" value="1975-08-19T23:15:30"&gt;&lt;/auro-datetime&gt;&lt;br&gt;
 &lt;auro-datetime type="time" value="1975-08-19T23:15:30"&gt;&lt;/auro-datetime&gt;</code></pre>
@@ -150,7 +148,6 @@ A `value` that ends in `Z` is in UTC. Without `timezone`, the element still show
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/utc.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/utc.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-datetime value="2020-09-22T01:38:22Z"&gt;&lt;/auro-datetime&gt;&lt;br&gt;
 &lt;auro-datetime type="time" value="2020-09-22T01:38:22Z"&gt;&lt;/auro-datetime&gt;&lt;br&gt;
 &lt;auro-datetime weekday="long" month="long" value="2020-09-22T01:38:22Z"&gt;&lt;/auro-datetime&gt;</code></pre>
@@ -184,7 +181,6 @@ On a day the clocks change in `timezone`, a `value` with no offset still shows a
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/timezone.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/timezone.html -->
-
 <pre class="language-html"><code class="language-html">&lt;p&gt;Your time zone: &lt;auro-datetime type="time"&gt;&lt;/auro-datetime&gt;&lt;/p&gt;
 &lt;p&gt;Hawai'i: &lt;auro-datetime type="time" timezone="Pacific/Honolulu"&gt;&lt;/auro-datetime&gt;&lt;/p&gt;
 &lt;p&gt;West coast: &lt;auro-datetime type="time" timezone="America/Los_Angeles"&gt;&lt;/auro-datetime&gt;&lt;/p&gt;
@@ -214,7 +210,6 @@ Use `locale` with a [BCP 47 language tag](https://developer.mozilla.org/en-US/do
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/locale-date.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/locale-date.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-datetime type="date" locale="en-GB" value="2020-09-22T01:38:22Z"&gt;&lt;/auro-datetime&gt;&lt;br&gt;
 &lt;auro-datetime type="date" locale="de-DE" value="2020-09-22T01:38:22Z"&gt;&lt;/auro-datetime&gt;&lt;br&gt;
 &lt;auro-datetime type="date" locale="ja-JP" value="2020-09-22T01:38:22Z"&gt;&lt;/auro-datetime&gt;</code></pre>
@@ -235,7 +230,6 @@ Use `locale` with a [BCP 47 language tag](https://developer.mozilla.org/en-US/do
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/locale-numeric.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/locale-numeric.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-datetime type="numeric" locale="en-GB" value="2020-09-22T01:38:22Z"&gt;&lt;/auro-datetime&gt;&lt;br&gt;
 &lt;auro-datetime type="numeric" locale="de-DE" value="2020-09-22T01:38:22Z"&gt;&lt;/auro-datetime&gt;&lt;br&gt;
 &lt;auro-datetime type="numeric" locale="ja-JP" value="2020-09-22T01:38:22Z"&gt;&lt;/auro-datetime&gt;</code></pre>
@@ -261,7 +255,6 @@ The browser decides whether each locale uses a 12- or 24-hour clock, not the ele
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/locale-time.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/locale-time.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-datetime type="time" locale="en-US" value="2020-09-22T14:05:00"&gt;&lt;/auro-datetime&gt;&lt;br&gt;
 &lt;auro-datetime type="time" locale="de-DE" value="2020-09-22T14:05:00"&gt;&lt;/auro-datetime&gt;&lt;br&gt;
 &lt;auro-datetime type="time" locale="ko-KR" value="2020-09-22T14:05:00"&gt;&lt;/auro-datetime&gt;&lt;br&gt;
@@ -283,7 +276,6 @@ Use `month="long"` to spell out the month name, such as "July", and `weekday="lo
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/long.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/long.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-datetime type="date" month="long" weekday="long"&gt;&lt;/auro-datetime&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
@@ -311,7 +303,7 @@ The element doesn't currently let content sit right against the date or time. Te
 <auro-datetime type="day">
 <span slot="pre">Day</span>
 <span slot="post">of <auro-datetime type="month" month="long"></auro-datetime> in the year <auro-datetime type="year"></auro-datetime></span>
-    falls on a <auro-datetime type="weekday" weekday="long"></auro-datetime>
+  falls on a <auro-datetime type="weekday" weekday="long"></auro-datetime>
 </auro-datetime>
 <!-- AURO-GENERATED-CONTENT:END -->
 </div>
@@ -319,7 +311,6 @@ The element doesn't currently let content sit right against the date or time. Te
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/slots.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/slots.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-datetime type="day"&gt;
   &lt;span slot="pre"&gt;Day&lt;/span&gt;
   &lt;span slot="post"&gt;of &lt;auro-datetime type="month" month="long"&gt;&lt;/auro-datetime&gt; in the year &lt;auro-datetime type="year"&gt;&lt;/auro-datetime&gt;&lt;/span&gt;
@@ -347,7 +338,6 @@ This example uses `2022-07-13T21:35:00-07:00`, a Pacific time.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/plus-minus.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/plus-minus.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-datetime type="time" value="2022-07-13T21:35:00-07:00"&gt;&lt;/auro-datetime&gt;&lt;br&gt;
 &lt;auro-datetime type="date" value="2022-07-13T21:35:00-07:00"&gt;&lt;/auro-datetime&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
@@ -368,7 +358,6 @@ This example uses `2022-07-14T06:00:00-04:00`, an Eastern time.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/east-plus-minus.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/east-plus-minus.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-datetime type="time" value="2022-07-14T06:00:00-04:00"&gt;&lt;/auro-datetime&gt;&lt;br&gt;
 &lt;auro-datetime type="date" value="2022-07-14T06:00:00-04:00"&gt;&lt;/auro-datetime&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
@@ -389,8 +378,8 @@ This example uses `2022-07-16T08:00:00-10:00`, a Hawaii time.
 <span slot="trigger">See code</span>
 <!-- AURO-GENERATED-CONTENT:START (CODE:src=../apiExamples/hawaii-plus-minus.html) -->
 <!-- The below code snippet is automatically added from ../apiExamples/hawaii-plus-minus.html -->
-
 <pre class="language-html"><code class="language-html">&lt;auro-datetime type="time" value="2022-07-16T08:00:00-10:00"&gt;&lt;/auro-datetime&gt;&lt;br&gt;
 &lt;auro-datetime type="date" value="2022-07-16T08:00:00-10:00"&gt;&lt;/auro-datetime&gt;</code></pre>
 <!-- AURO-GENERATED-CONTENT:END -->
 </auro-accordion>
+<!-- AURO-GENERATED-CONTENT:END -->
